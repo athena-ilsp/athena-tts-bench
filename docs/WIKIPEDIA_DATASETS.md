@@ -1,5 +1,9 @@
 # Building a dataset from Wikipedia
 
+For a worked example, see [how to use an LLM to suggest titles, label
+candidates and draft a regex normalizer](NEW_LANGUAGE_QUICKSTART.md#use-an-llm-to-help-build-your-dataset).
+The collector itself uses the MediaWiki API and runs without an LLM.
+
 The collector provides a starting point for a new language dataset. It can
 request an accessible Wikipedia language edition, preserve source provenance,
 and produce candidate records in AthenaTTS-Bench's dataset format. It does not
